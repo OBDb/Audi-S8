@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22102A
+test_cases:
+- expected_values:
+    S8_ACCEL_PEDAL_SENS_1_V: 1255
+  response: 7E80562102A1883
+- expected_values:
+    S8_ACCEL_PEDAL_SENS_1_V: 1847.2
+  response: 7E80562102A2414

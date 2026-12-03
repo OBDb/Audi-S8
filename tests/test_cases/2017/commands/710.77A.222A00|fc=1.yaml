@@ -1,0 +1,17 @@
+command_id: 710.77A.222A00|fc=1
+test_cases:
+- expected_values:
+    S8_MQB_GEN_TRG_V: 21.2
+  response: 77A04622A006A
+- expected_values:
+    S8_MQB_GEN_TRG_V: 25.3
+  response: 77A04622A0093
+- expected_values:
+    S8_MQB_GEN_TRG_V: 25.4
+  response: 77A04622A0094
+- expected_values:
+    S8_MQB_GEN_TRG_V: 25.5
+  response: 77A04622A0095
+- expected_values:
+    S8_MQB_GEN_TRG_V: 25.6
+  response: 77A04622A0096

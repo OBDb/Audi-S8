@@ -1,0 +1,8 @@
+command_id: 710.77A.222A1C|fc=1
+test_cases:
+- expected_values:
+    S8_GEN_CURRENT: 203.4
+  response: 77A05622A1C0798
+- expected_values:
+    S8_GEN_CURRENT: 208.7
+  response: 77A05622A1C07CD

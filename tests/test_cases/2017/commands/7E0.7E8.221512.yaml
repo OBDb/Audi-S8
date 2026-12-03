@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221512
+test_cases:
+- expected_values:
+    S8_ECT_MIN: 143.25
+  response: 7E804621512FF

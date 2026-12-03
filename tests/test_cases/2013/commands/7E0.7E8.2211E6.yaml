@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211E6
+test_cases:
+- expected_values:
+    S8_MQB_DPF_EXH_VOL: 0.1
+  response: 7E8056211E60001
+- expected_values:
+    S8_MQB_DPF_EXH_VOL: 153.3
+  response: 7E8056211E605FD
+- expected_values:
+    S8_MQB_DPF_EXH_VOL: 355.5
+  response: 7E8056211E60DE3

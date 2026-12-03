@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215CF
+test_cases:
+- expected_values:
+    S8_LONGTITUDINAL_ACCELERATION_RAW_VALUE: 0.75
+  response: 7E8056215CF02EE
+- expected_values:
+    S8_LONGTITUDINAL_ACCELERATION_RAW_VALUE: -0.188
+  response: 7E8056215CFFF44

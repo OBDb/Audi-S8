@@ -1,0 +1,5 @@
+command_id: 746.7B0.222605
+test_cases:
+- expected_values:
+    S8_CLIMATE_REFRIG_P: 0.2
+  response: 7B0056226050149

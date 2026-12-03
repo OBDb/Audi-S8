@@ -1,0 +1,23 @@
+command_id: 7E1.222B1E
+test_cases:
+- expected_values:
+    S8_TIRE_RR_SPD: 0
+  response: 7E905622B1E0000
+- expected_values:
+    S8_TIRE_RR_SPD: 11.5
+  response: 7E905622B1E0073
+- expected_values:
+    S8_TIRE_RR_SPD: 36.5
+  response: 7E905622B1E016D
+- expected_values:
+    S8_TIRE_RR_SPD: 39.4
+  response: 7E905622B1E018A
+- expected_values:
+    S8_TIRE_RR_SPD: 40.3
+  response: 7E905622B1E0193
+- expected_values:
+    S8_TIRE_RR_SPD: 62.3
+  response: 7E905622B1E026F
+- expected_values:
+    S8_TIRE_RR_SPD: 80.1
+  response: 7E905622B1E0321

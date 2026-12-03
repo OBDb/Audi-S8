@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2211C1
+test_cases:
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 0
+  response: 7E8056211C10000
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 2
+  response: 7E8056211C10295
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 2
+  response: 7E8056211C102EC
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 3
+  response: 7E8056211C10317
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 3
+  response: 7E8056211C1032F
+- expected_values:
+    S8_PARTICLE_FLT_FIELD_REGEN: 19
+  response: 7E8056211C11326

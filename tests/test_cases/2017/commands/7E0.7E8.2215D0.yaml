@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215D0
+test_cases:
+- expected_values:
+    S8_YAW_ACCEL_RAW: 0.195
+  response: 7E8056215D000C3
+- expected_values:
+    S8_YAW_ACCEL_RAW: 0.392
+  response: 7E8056215D00188

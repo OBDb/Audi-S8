@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222108
+test_cases:
+- expected_values:
+    S8_DRIVING_RES_INDEX: 1
+  response: '7E90462210881'
+- expected_values:
+    S8_DRIVING_RES_INDEX: 2
+  response: '7E90462210882'

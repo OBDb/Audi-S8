@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2213F6
+test_cases:
+- expected_values:
+    S8_NL_PRE_0: 2.40158
+  response: 7E8056213F67AF6
+- expected_values:
+    S8_NL_PRE_0: 2.5
+  response: 7E8056213F68000

@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221026
+test_cases:
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 0
+  response: '7E8056210260000'
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 44.1
+  response: 7E80562102601B9
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 60.2
+  response: 7E805621026025A
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 85.3
+  response: '7E8056210260355'
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 103.2
+  response: '7E8056210260408'
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 186
+  response: '7E8056210260744'
+- expected_values:
+    S8_MQB_MAF_1_B1_RAW: 275
+  response: 7E8056210260ABE

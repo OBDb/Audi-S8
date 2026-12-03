@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2214B4
+test_cases:
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 11
+  response: 7E8056214B4044C
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 23
+  response: 7E8056214B408FC
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 33
+  response: 7E8056214B40CE4
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 59
+  response: 7E8056214B4170C
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 80
+  response: 7E8056214B41F40

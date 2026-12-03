@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221002
+test_cases:
+- expected_values:
+    S8_AC_COMP_T: 12
+  response: '7E8056210020078'
+- expected_values:
+    S8_AC_COMP_T: 22
+  response: 7E80562100200DC

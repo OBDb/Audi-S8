@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22708C
+test_cases:
+- expected_values:
+    S8_FILL_P_CLU_C: 250
+  response: 7E90462708C19
+- expected_values:
+    S8_FILL_P_CLU_C: 260
+  response: 7E90462708C1A

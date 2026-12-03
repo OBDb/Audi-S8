@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    S8_REQ_TQ_AMOUNT: 24.8
+  response: 7E8056210BE00F8
+- expected_values:
+    S8_REQ_TQ_AMOUNT: 28.1
+  response: 7E8056210BE0119

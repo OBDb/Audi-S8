@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221632
+test_cases:
+- expected_values:
+    S8_EOT_MEAS: 0.8
+  response: 7E8056216320AB3
+- expected_values:
+    S8_EOT_MEAS: 10.4
+  response: 7E8056216320B13

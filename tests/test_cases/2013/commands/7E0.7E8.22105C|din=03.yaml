@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22105C|din=03
+test_cases:
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 0
+  response: 7E80562105C0000
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 0.03
+  response: 7E80562105C0003
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 1.8
+  response: 7E80562105C00B4
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 2.43
+  response: 7E80562105C00F3
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 2.85
+  response: 7E80562105C011D
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 2.97
+  response: 7E80562105C0129

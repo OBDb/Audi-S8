@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22138B
+test_cases:
+- expected_values:
+    S8_IGA_IGC_1: 7.0965
+  response: 7E80562138B72B1
+- expected_values:
+    S8_IGA_IGC_1: 8.5955
+  response: 7E80562138B7606

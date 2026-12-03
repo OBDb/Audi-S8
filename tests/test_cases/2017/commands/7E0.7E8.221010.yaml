@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221010
+test_cases:
+- expected_values:
+    S8_ENGINE_TORQUE: 35.2
+  response: '7E8056210100160'
+- expected_values:
+    S8_ENGINE_TORQUE: 104.6
+  response: '7E8056210100416'

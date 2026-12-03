@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215B7
+test_cases:
+- expected_values:
+    S8_ENG_OIL_SUMP_T: 34.46
+  response: 7E8056215B70ABB
+- expected_values:
+    S8_ENG_OIL_SUMP_T: 51.74
+  response: 7E8056215B70B1B

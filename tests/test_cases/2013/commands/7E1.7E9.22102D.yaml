@@ -1,0 +1,23 @@
+command_id: 7E1.7E9.22102D
+test_cases:
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 800
+  response: 7E90562102D2003
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 1088
+  response: 7E90562102D4004
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 384
+  response: 7E90562102D8001
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 7808
+  response: 7E90562102D801E
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 1472
+  response: 7E90562102DC005
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 1728
+  response: 7E90562102DC006
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 2240
+  response: 7E90562102DC008

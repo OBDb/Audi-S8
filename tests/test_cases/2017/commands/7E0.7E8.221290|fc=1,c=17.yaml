@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221290|fc=1,c=17
+test_cases:
+- expected_values:
+    S8_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 784.81962
+  response: 7E805621290B055
+- expected_values:
+    S8_OXYGEN_SNS_1_BANK_1_CERAMIC_T: 785.42898
+  response: 7E805621290B06F

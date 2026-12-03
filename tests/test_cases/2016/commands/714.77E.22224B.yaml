@@ -1,0 +1,26 @@
+command_id: 714.77E.22224B
+test_cases:
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 271
+  response: 77E0562224B010F
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 273
+  response: 77E0562224B0111
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 274
+  response: 77E0562224B0112
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 277
+  response: 77E0562224B0115
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 283
+  response: 77E0562224B011B
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 284
+  response: 77E0562224B011C
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 285
+  response: 77E0562224B011D
+- expected_values:
+    S8_DASH_OIL_THERMAL_WEAR: 286
+  response: 77E0562224B011E

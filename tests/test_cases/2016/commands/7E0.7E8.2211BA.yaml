@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211BA
+test_cases:
+- expected_values:
+    S8_OIL_LEVEL: 5.2848
+  response: 7E8056211BA339C
+- expected_values:
+    S8_OIL_LEVEL: 6.5204
+  response: 7E8056211BA3FAD
+- expected_values:
+    S8_OIL_LEVEL: 7.1676
+  response: 7E8056211BA45FF
+- expected_values:
+    S8_OIL_LEVEL: 7.3728
+  response: 7E8056211BA4800
+- expected_values:
+    S8_OIL_LEVEL: 9.6032
+  response: 7E8056211BA5DC8

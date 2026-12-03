@@ -1,0 +1,5 @@
+command_id: 71D.787.222B0A|fc=1
+test_cases:
+- expected_values:
+    S8_TQ_DISTRIBUTION: 0
+  response: 78705622B0A0000

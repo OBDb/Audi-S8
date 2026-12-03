@@ -1,0 +1,5 @@
+command_id: 71D.787.222B16|fc=1
+test_cases:
+- expected_values:
+    S8_VSS_71D: 0
+  response: 78705622B160000

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22127B
+test_cases:
+- expected_values:
+    S8_VARIABLE_VLV_TIM_INT_1: 61.88654
+  response: 7E80562127B4F37
+- expected_values:
+    S8_VARIABLE_VLV_TIM_INT_1: 64.82538
+  response: 7E80562127B52FA

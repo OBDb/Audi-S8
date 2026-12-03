@@ -1,0 +1,8 @@
+command_id: 71D.787.222B03|fc=1
+test_cases:
+- expected_values:
+    S8_OIL_SENS_T_1: 0
+  response: 78704622B0328
+- expected_values:
+    S8_OIL_SENS_T_1: 3
+  response: 78704622B032B

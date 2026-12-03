@@ -1,0 +1,12 @@
+command_id: 710.77A.22123A|fc=1
+test_cases:
+- expected_values:
+    S8_BZE_Q_LAD: 4927974.6
+  response: |-
+    77A100962123A02EFF3
+    77A2102E113AAAAAAAA
+- expected_values:
+    S8_BZE_Q_LAD: 4928665.8
+  response: |-
+    77A100962123A02F00E
+    77A2102E140AAAAAAAA

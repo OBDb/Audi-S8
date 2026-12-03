@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221633
+test_cases:
+- expected_values:
+    S8_LONGITUDINAL_ACCEL: 0.139
+  response: 7E805621633008B
+- expected_values:
+    S8_LONGITUDINAL_ACCEL: -0.323
+  response: 7E805621633FEBD

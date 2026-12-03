@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221224
+test_cases:
+- expected_values:
+    S8_TQ_LOSS_ADPT_GEAR: 5.1
+  response: '7E8056212240033'
+- expected_values:
+    S8_TQ_LOSS_ADPT_GEAR: 9.8
+  response: '7E8056212240062'

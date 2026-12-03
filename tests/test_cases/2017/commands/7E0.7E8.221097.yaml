@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221097
+test_cases:
+- expected_values:
+    S8_GENERATOR_PERFORMANCE: 3449.4768
+  response: 7E805621097016E
+- expected_values:
+    S8_GENERATOR_PERFORMANCE: 3647.3976
+  response: '7E8056210970183'

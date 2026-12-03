@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222105
+test_cases:
+- expected_values:
+    S8_TQ_TRANSMITTING: 3.1
+  response: 7E905622105001F
+- expected_values:
+    S8_TQ_TRANSMITTING: 5.6
+  response: '7E9056221050038'

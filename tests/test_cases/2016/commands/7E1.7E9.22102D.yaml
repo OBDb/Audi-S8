@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.22102D
+test_cases:
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 512
+  response: 7E90562102D0002
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 14336
+  response: 7E90562102D0038
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 384
+  response: 7E90562102D8001
+- expected_values:
+    S8_MQB_DQ200_P_SUPPLY_ACTUAL_P_AD_VALUE: 960
+  response: 7E90562102DC003

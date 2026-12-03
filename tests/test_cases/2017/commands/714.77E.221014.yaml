@@ -1,0 +1,8 @@
+command_id: 714.77E.221014
+test_cases:
+- expected_values:
+    S8_DASH_AMBIENT_AIR_T: -1.5
+  response: '77E0462101461'
+- expected_values:
+    S8_DASH_AMBIENT_AIR_T: 32
+  response: 77E04621014A4

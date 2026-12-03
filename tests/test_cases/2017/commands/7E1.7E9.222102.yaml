@@ -1,0 +1,14 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 130
+  response: '7E9056221020208'
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 829
+  response: 7E9056221020CF4
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1216
+  response: '7E9056221021300'
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1476
+  response: '7E9056221021710'

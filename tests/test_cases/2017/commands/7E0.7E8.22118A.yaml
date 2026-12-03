@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22118A
+test_cases:
+- expected_values:
+    S8_7E0_118A_B0_RAW: 0
+  response: 7E80562118A0000
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18720
+  response: 7E80562118A4920
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18748
+  response: 7E80562118A493C
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18794
+  response: 7E80562118A496A
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18818
+  response: 7E80562118A4982
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18847
+  response: 7E80562118A499F
+- expected_values:
+    S8_7E0_118A_B0_RAW: 18848
+  response: 7E80562118A49A0

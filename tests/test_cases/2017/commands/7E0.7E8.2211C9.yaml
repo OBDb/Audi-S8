@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211C9
+test_cases:
+- expected_values:
+    S8_FUEL_PMP_ADPT: 31.8
+  response: 7E8056211C9013E
+- expected_values:
+    S8_FUEL_PMP_ADPT: 35.1
+  response: 7E8056211C9015F

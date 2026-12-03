@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2215B8|din=03
+test_cases:
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 23.476
+  response: 7E8056215B816ED
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 26.628
+  response: 7E8056215B81A01
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 27.588
+  response: 7E8056215B81AF1
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 30.844
+  response: 7E8056215B81E1F

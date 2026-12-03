@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22105C|din=03
+test_cases:
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 0
+  response: 7E80562105C0000
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 100
+  response: 7E80562105CFFFA
+- expected_values:
+    S8_PQ35_GEN_LOAD_7E0_105C: 100
+  response: 7E80562105CFFFD

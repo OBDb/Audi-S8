@@ -1,0 +1,14 @@
+command_id: 710.77A.222A07
+test_cases:
+- expected_values:
+    S8_BAT_V_2A07: 12.016
+  response: 77A05622A071F50
+- expected_values:
+    S8_BAT_V_2A07: 14.24
+  response: 77A05622A072800
+- expected_values:
+    S8_BAT_V_2A07: 14.495
+  response: 77A05622A0728FF
+- expected_values:
+    S8_BAT_V_2A07: 20.002
+  response: 77A05622A073E82

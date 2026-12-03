@@ -1,0 +1,5 @@
+command_id: 71D.787.222B0E|fc=1
+test_cases:
+- expected_values:
+    S8_AWD_PMP_V: 0.00188
+  response: 78704622B0E7F

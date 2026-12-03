@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221063
+test_cases:
+- expected_values:
+    S8_ENG_OUTLET_ECT_CALC: 8.2
+  response: 7E8056210630AFD
+- expected_values:
+    S8_ENG_OUTLET_ECT_CALC: 12
+  response: 7E8056210630B23

@@ -1,0 +1,32 @@
+command_id: 7E1.7E9.221017
+test_cases:
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170000'
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: 7E905621017004B
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170057'
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170070'
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170074'
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: 7E90562101700C9
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: 7E90562101700D1
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: 7E90562101700D5
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: 7E90562101700D6
+- expected_values:
+    S8_PQ35_ROAD_RESISTANCE: -31
+  response: '7E9056210170170'

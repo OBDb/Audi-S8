@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221129
+test_cases:
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: 0
+  response: '7E8056211290000'
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -16.5
+  response: 7E805621129FFDF
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -16
+  response: 7E805621129FFE0
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -15.5
+  response: 7E805621129FFE1
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -15
+  response: 7E805621129FFE2
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -14.5
+  response: 7E805621129FFE3
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -13
+  response: 7E805621129FFE6
+- expected_values:
+    S8_PQ35_COMPRESSION_TEST_CYL_1: -11
+  response: 7E805621129FFEA

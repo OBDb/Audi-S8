@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211A4
+test_cases:
+- expected_values:
+    S8_FUEL_PMP_CMD_DUTY: 29.11063
+  response: 7E8056211A44A86
+- expected_values:
+    S8_FUEL_PMP_CMD_DUTY: 29.14725
+  response: 7E8056211A44A9E

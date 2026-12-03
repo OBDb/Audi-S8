@@ -1,0 +1,12 @@
+command_id: 714.77E.2222B8|fc=1
+test_cases:
+- expected_values:
+    S8_714_22B8_B0_RAW: 2450081617
+  response: |-
+    77E10096222B8920947
+    77E21510701AAAAAAAA
+- expected_values:
+    S8_714_22B8_B0_RAW: 2792748897
+  response: |-
+    77E10096222B8A675F7
+    77E21610701AAAAAAAA

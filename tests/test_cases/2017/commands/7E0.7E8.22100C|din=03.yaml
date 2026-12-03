@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22100C|din=03
+test_cases:
+- expected_values:
+    S8_7E0_100C_B0_RAW: 0
+  response: 7E80762100C00000389
+- expected_values:
+    S8_7E0_100C_B0_RAW: 0
+  response: 7E80762100C00001100
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFAB5D
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFFBFE
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFFC1A

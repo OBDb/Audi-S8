@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221155
+test_cases:
+- expected_values:
+    S8_EM_TORQ_3: 9.625
+  response: '7E8056211550134'
+- expected_values:
+    S8_EM_TORQ_3: 9.65625
+  response: '7E8056211550135'
+- expected_values:
+    S8_EM_TORQ_3: 9.6875
+  response: '7E8056211550136'

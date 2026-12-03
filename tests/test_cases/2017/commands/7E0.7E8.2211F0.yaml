@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    S8_BOOST_P_ACT: 101.61719
+  response: 7E8056211F032CF
+- expected_values:
+    S8_BOOST_P_ACT: 101.84375
+  response: 7E8056211F032EC

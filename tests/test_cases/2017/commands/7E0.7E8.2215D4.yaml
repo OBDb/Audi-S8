@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215D4
+test_cases:
+- expected_values:
+    S8_LAMBDA_OUTPUT: 0.90793
+  response: 7E8056215D47437
+- expected_values:
+    S8_LAMBDA_OUTPUT: 0.94687
+  response: 7E8056215D47933

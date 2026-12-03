@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2212B0|fc=1,c=17
+test_cases:
+- expected_values:
+    S8_ACCELERATION_29BIT: 0.163
+  response: 7E8056212B000A3
+- expected_values:
+    S8_ACCELERATION_29BIT: -0.58
+  response: 7E8056212B0FDBC

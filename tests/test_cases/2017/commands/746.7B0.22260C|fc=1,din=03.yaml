@@ -1,0 +1,11 @@
+command_id: 746.7B0.22260C|fc=1,din=03
+test_cases:
+- expected_values:
+    S8_HVAC_FL_VENT_T: 1.8
+  response: 7B00562260C0012
+- expected_values:
+    S8_HVAC_FL_VENT_T: 26.6
+  response: 7B00562260C010A
+- expected_values:
+    S8_HVAC_FL_VENT_T: -1.7
+  response: 7B00562260CFFEF

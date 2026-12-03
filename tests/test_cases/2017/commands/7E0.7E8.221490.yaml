@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221490
+test_cases:
+- expected_values:
+    S8_BRAKE_BOOSTER_LOW_P_ACT: 937.78544
+  response: 7E8056214905DC7
+- expected_values:
+    S8_BRAKE_BOOSTER_LOW_P_ACT: 941.34017
+  response: 7E8056214905E22

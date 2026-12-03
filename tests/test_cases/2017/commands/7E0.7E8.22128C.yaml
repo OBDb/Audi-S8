@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22128C
+test_cases:
+- expected_values:
+    S8_AVG_INJ_TIME: 0.374
+  response: 7E80762128C000003A7
+- expected_values:
+    S8_AVG_INJ_TIME: 0.6928
+  response: 7E80762128C000006C4

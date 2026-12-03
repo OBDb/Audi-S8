@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2215B8|din=03
+test_cases:
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 16.92
+  response: 7E8056215B81086
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 19.248
+  response: 7E8056215B812CC
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 19.816
+  response: 7E8056215B8135A
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.072
+  response: 7E8056215B8139A
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.212
+  response: 7E8056215B813BD
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.428
+  response: 7E8056215B813F3
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.636
+  response: 7E8056215B81427
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.904
+  response: 7E8056215B8146A
+- expected_values:
+    S8_OIL_LEVEL_LAST_7E0_15B8: 20.948
+  response: 7E8056215B81475

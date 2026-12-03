@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2211BB
+test_cases:
+- expected_values:
+    S8_OIL_CRIT: 2.2356
+  response: 7E8056211BB15D5
+- expected_values:
+    S8_OIL_CRIT: 3.3832
+  response: 7E8056211BB210A
+- expected_values:
+    S8_OIL_CRIT: 3.5836
+  response: 7E8056211BB22FF
+- expected_values:
+    S8_OIL_CRIT: 3.6864
+  response: 7E8056211BB2400
+- expected_values:
+    S8_OIL_CRIT: 5.6852
+  response: 7E8056211BB3785

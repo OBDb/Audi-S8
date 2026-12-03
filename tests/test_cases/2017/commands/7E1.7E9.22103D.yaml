@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22103D
+test_cases:
+- expected_values:
+    S8_ODO_7E1_2: 113095
+  response: 7E90662103D01B9C7
+- expected_values:
+    S8_ODO_7E1_2: 113123
+  response: 7E90662103D01B9E3

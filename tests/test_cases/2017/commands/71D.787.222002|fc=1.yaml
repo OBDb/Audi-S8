@@ -1,0 +1,8 @@
+command_id: 71D.787.222002|fc=1
+test_cases:
+- expected_values:
+    S8_ENG_TQ_V2: 6.664
+  response: '787056220020055'
+- expected_values:
+    S8_ENG_TQ_V2: 7.056
+  response: 78705622002005A

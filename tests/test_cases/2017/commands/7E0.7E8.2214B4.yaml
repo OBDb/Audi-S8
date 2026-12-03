@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2214B4
+test_cases:
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 10
+  response: 7E8056214B403E8
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 13
+  response: 7E8056214B40514
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 14
+  response: 7E8056214B40578
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 27
+  response: 7E8056214B40A8C
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 33
+  response: 7E8056214B40CE4
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 34
+  response: 7E8056214B40D48
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 40
+  response: 7E8056214B40FA0
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 52
+  response: 7E8056214B41450
+- expected_values:
+    S8_FUEL_LEVEL_INPUT_V1: 55
+  response: 7E8056214B4157C

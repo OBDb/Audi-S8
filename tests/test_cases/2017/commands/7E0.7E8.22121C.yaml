@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22121C
+test_cases:
+- expected_values:
+    S8_AIR_FILLING: 34.03198
+  response: 7E80562121C05AC
+- expected_values:
+    S8_AIR_FILLING: 41.18057
+  response: 7E80562121C06DD
