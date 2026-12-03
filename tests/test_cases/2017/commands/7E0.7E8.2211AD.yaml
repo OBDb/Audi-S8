@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211AD
+test_cases:
+- expected_values:
+    S8_MAF_CMD: 56.5
+  response: 7E8056211AD0235
+- expected_values:
+    S8_MAF_CMD: 103.1
+  response: 7E8056211AD0407

@@ -1,0 +1,12 @@
+references:
+  - "https://en.wikipedia.org/wiki/Audi_S8"
+
+generations:
+  - name: "Third Generation (D4)"
+    start_year: 2012
+    end_year: 2018
+    description: "Performance full-size sedan with the 4.0 L twin-turbo TFSI V8, cylinder on demand, an eight-speed Tiptronic and quattro."
+  - name: "Fourth Generation (D5)"
+    start_year: 2020
+    end_year: null
+    description: "Performance full-size sedan on the MLB Evo platform with the 4.0 L TFSI V8 and a 48 V mild hybrid system."

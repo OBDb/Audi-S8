@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221282
+test_cases:
+- expected_values:
+    S8_EXHAUST_GAS_T_BEFORE_CATALYST: 248.15
+  response: '7E8056212825658'
+- expected_values:
+    S8_EXHAUST_GAS_T_BEFORE_CATALYST: 420.93
+  response: '7E8056212827817'
+- expected_values:
+    S8_EXHAUST_GAS_T_BEFORE_CATALYST: 476.69
+  response: 7E80562128282FB
+- expected_values:
+    S8_EXHAUST_GAS_T_BEFORE_CATALYST: 587.41
+  response: 7E805621282989B

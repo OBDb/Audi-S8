@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221152
+test_cases:
+- expected_values:
+    S8_MISFIRES__CYL__2: 48
+  response: '7E8056211520030'
+- expected_values:
+    S8_MISFIRES__CYL__2: 49
+  response: '7E8056211520031'
+- expected_values:
+    S8_MISFIRES__CYL__2: 50
+  response: '7E8056211520032'
+- expected_values:
+    S8_MISFIRES__CYL__2: 51
+  response: '7E8056211520033'
+- expected_values:
+    S8_MISFIRES__CYL__2: 53
+  response: '7E8056211520035'

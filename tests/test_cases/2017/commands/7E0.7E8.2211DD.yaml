@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DD
+test_cases:
+- expected_values:
+    S8_INT_MANIFOLD_P_CMD: 502.1875
+  response: 7E8056211DD191C
+- expected_values:
+    S8_INT_MANIFOLD_P_CMD: 696.48438
+  response: 7E8056211DD22D3

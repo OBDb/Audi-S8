@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    S8_7E0_11F1_B0_RAW: 10232
+  response: 7E8056211F127F8
+- expected_values:
+    S8_7E0_11F1_B0_RAW: 15624
+  response: 7E8056211F13D08
+- expected_values:
+    S8_7E0_11F1_B0_RAW: 19095
+  response: 7E8056211F14A97

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2215C1
+test_cases:
+- expected_values:
+    S8_IAT_BEFORE_THROTTLE: -3.75
+  response: 7E8046215C13B
+- expected_values:
+    S8_IAT_BEFORE_THROTTLE: 0.75
+  response: 7E8046215C141

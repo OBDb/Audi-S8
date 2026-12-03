@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.22100C|din=03
+test_cases:
+- expected_values:
+    S8_7E0_100C_B0_RAW: 0
+  response: 7E80762100C00000828
+- expected_values:
+    S8_7E0_100C_B0_RAW: 0
+  response: 7E80762100C00000D81
+- expected_values:
+    S8_7E0_100C_B0_RAW: 0
+  response: 7E80762100C00001A95
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFF885D
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFF8A96
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFF8CD0
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFF8D51
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFF473
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFF5E6
+- expected_values:
+    S8_7E0_100C_B0_RAW: 65535
+  response: 7E80762100CFFFFFC9A

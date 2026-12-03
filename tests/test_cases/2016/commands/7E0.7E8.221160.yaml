@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    S8_ODO_HD: 98884406
+  response: 7E80762116005E4DB36
+- expected_values:
+    S8_ODO_HD: 99024287
+  response: 7E80762116005E6FD9F
+- expected_values:
+    S8_ODO_HD: 99148754
+  response: 7E80762116005E8E3D2
+- expected_values:
+    S8_ODO_HD: 99606528
+  response: 7E80762116005EFE000
+- expected_values:
+    S8_ODO_HD: 99717374
+  response: 7E80762116005F190FE
+- expected_values:
+    S8_ODO_HD: 99745905
+  response: 7E80762116005F20071
+- expected_values:
+    S8_ODO_HD: 99746730
+  response: 7E80762116005F203AA

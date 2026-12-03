@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2214CE
+test_cases:
+- expected_values:
+    S8_PQ35_POST_INJ_3_ACTIVATION_DURATION: 2.7124
+  response: 7E8056214CE1A7D
+- expected_values:
+    S8_PQ35_POST_INJ_3_ACTIVATION_DURATION: 2.8812
+  response: 7E8056214CE1C23
+- expected_values:
+    S8_PQ35_POST_INJ_3_ACTIVATION_DURATION: 2.9684
+  response: 7E8056214CE1CFD
+- expected_values:
+    S8_PQ35_POST_INJ_3_ACTIVATION_DURATION: 3.1748
+  response: 7E8056214CE1F01
+- expected_values:
+    S8_PQ35_POST_INJ_3_ACTIVATION_DURATION: 7.2372
+  response: 7E8056214CE46AD

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210EB
+test_cases:
+- expected_values:
+    S8_CRANK_ROT_ANG: 67.5
+  response: 7E8056210EB02A3
+- expected_values:
+    S8_CRANK_ROT_ANG: 68.3
+  response: 7E8056210EB02AB

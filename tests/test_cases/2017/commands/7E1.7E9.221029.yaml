@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221029
+test_cases:
+- expected_values:
+    S8_CURRENT_N371_P_CTRL_6: 50
+  response: 7E90562102901F4
+- expected_values:
+    S8_CURRENT_N371_P_CTRL_6: 391.3
+  response: 7E9056210290F49

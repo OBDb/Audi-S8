@@ -1,0 +1,29 @@
+command_id: 7E1.7E9.222102
+test_cases:
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 0
+  response: '7E9056221020000'
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 656
+  response: 7E9056221020A40
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1274
+  response: 7E90562210213E8
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1385
+  response: 7E90562210215A4
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1454
+  response: 7E90562210216B8
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1664
+  response: 7E9056221021A00
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1676
+  response: 7E9056221021A30
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1742
+  response: 7E9056221021B38
+- expected_values:
+    S8_MQB_TCM_TRANSMISSION_INPUT_SPD: 1946
+  response: 7E9056221021E68

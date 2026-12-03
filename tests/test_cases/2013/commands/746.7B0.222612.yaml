@@ -1,0 +1,8 @@
+command_id: 746.7B0.222612
+test_cases:
+- expected_values:
+    S8_HVAC_EVAP_T: 2.1
+  response: 7B0056226120015
+- expected_values:
+    S8_HVAC_EVAP_T: 9.2
+  response: 7B005622612005C

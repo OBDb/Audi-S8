@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222002
+test_cases:
+- expected_values:
+    S8_ENG_TQ_7E1: 91
+  response: 7E905622002005B
+- expected_values:
+    S8_ENG_TQ_7E1: 152
+  response: '7E9056220020098'

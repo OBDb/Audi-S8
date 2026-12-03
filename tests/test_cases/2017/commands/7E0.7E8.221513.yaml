@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221513
+test_cases:
+- expected_values:
+    S8_ECT_LINEAR: 6.05296
+  response: '7E8056215134812'
+- expected_values:
+    S8_ECT_LINEAR: 14.44656
+  response: '7E8056215135343'

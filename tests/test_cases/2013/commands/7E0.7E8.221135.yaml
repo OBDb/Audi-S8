@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221135
+test_cases:
+- expected_values:
+    S8_COOLANT_T: 80
+  response: 7E8056211350DCB
+- expected_values:
+    S8_COOLANT_T: 80.9
+  response: 7E8056211350DD4
+- expected_values:
+    S8_COOLANT_T: 81.4
+  response: 7E8056211350DD9
+- expected_values:
+    S8_COOLANT_T: 83.6
+  response: 7E8056211350DEF
+- expected_values:
+    S8_COOLANT_T: 85
+  response: 7E8056211350DFD

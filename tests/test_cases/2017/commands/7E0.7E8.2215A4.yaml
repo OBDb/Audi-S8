@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2215A4
+test_cases:
+- expected_values:
+    S8_OIL_LEVEL_STATIC: 19.832
+  response: 7E8056215A4135E

@@ -1,0 +1,8 @@
+command_id: 710.77A.222A0C
+test_cases:
+- expected_values:
+    S8_BAT_SOC: 76
+  response: 77A04622A0C4C
+- expected_values:
+    S8_BAT_SOC: 92
+  response: 77A04622A0C5C

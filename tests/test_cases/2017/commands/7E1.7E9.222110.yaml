@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.222110
+test_cases:
+- expected_values:
+    S8_ENG_SPEC_TQ_DURING: 90
+  response: 7E905622110005A
+- expected_values:
+    S8_ENG_SPEC_TQ_DURING: 142
+  response: 7E905622110008E

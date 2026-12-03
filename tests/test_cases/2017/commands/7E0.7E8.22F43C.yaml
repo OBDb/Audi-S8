@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    S8_EXH_GAS_T: 394.4
+  response: 7E80562F43C10F8
+- expected_values:
+    S8_EXH_GAS_T: 413.9
+  response: 7E80562F43C11BB

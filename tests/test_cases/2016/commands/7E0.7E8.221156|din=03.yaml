@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    S8_7E0_1156_RAW: 2221
+  response: 7E80562115608AD
+- expected_values:
+    S8_7E0_1156_RAW: 2222
+  response: 7E80562115608AE
+- expected_values:
+    S8_7E0_1156_RAW: 2223
+  response: 7E80562115608AF
+- expected_values:
+    S8_7E0_1156_RAW: 2224
+  response: 7E80562115608B0

@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.221033
+test_cases:
+- expected_values:
+    S8_TIME_SINCE_SHIFT: 900
+  response: 7E9046210331E
+- expected_values:
+    S8_TIME_SINCE_SHIFT: 3750
+  response: 7E9046210337D

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221124
+test_cases:
+- expected_values:
+    S8_CAMSHAFT_VSS: 614.25
+  response: '7E8056211240999'
+- expected_values:
+    S8_CAMSHAFT_VSS: 683.5
+  response: 7E8056211240AAE

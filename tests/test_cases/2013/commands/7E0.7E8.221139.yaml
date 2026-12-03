@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221139
+test_cases:
+- expected_values:
+    S8_MEAN_INJ_QUANTITY: 151.52
+  response: 7E8056211393B30
+- expected_values:
+    S8_MEAN_INJ_QUANTITY: 163.71
+  response: 7E8056211393FF3
+- expected_values:
+    S8_MEAN_INJ_QUANTITY: 163.99
+  response: 7E805621139400F
+- expected_values:
+    S8_MEAN_INJ_QUANTITY: 183.89
+  response: 7E80562113947D5

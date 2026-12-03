@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F41F
+test_cases:
+- expected_values:
+    S8_RUNTM: 288
+  response: 7E80562F41F0120
+- expected_values:
+    S8_RUNTM: 1535
+  response: 7E80562F41F05FF
+- expected_values:
+    S8_RUNTM: 1589
+  response: 7E80562F41F0635

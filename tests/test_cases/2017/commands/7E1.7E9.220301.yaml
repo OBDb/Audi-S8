@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.220301
+test_cases:
+- expected_values:
+    S8_CTRL_MODULE_T: 3
+  response: 7E9046203012B
+- expected_values:
+    S8_CTRL_MODULE_T: 6
+  response: 7E9046203012E

@@ -1,0 +1,8 @@
+command_id: 710.77A.222A08|fc=1
+test_cases:
+- expected_values:
+    S8_BAT_CURRENT_FILTERED: 8.7
+  response: 77A06622A082DE8BC
+- expected_values:
+    S8_BAT_CURRENT_FILTERED: 15.3
+  response: 77A06622A082E0284

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211E0
+test_cases:
+- expected_values:
+    S8_CMD_CRANK_TQ: 57.2
+  response: 7E8056211E0023C
+- expected_values:
+    S8_CMD_CRANK_TQ: 163.2
+  response: 7E8056211E00660

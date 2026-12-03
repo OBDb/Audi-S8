@@ -1,0 +1,26 @@
+command_id: 7E1.7E9.222131
+test_cases:
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 4
+  response: '7E9056221310004'
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 5
+  response: '7E9056221310005'
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 7
+  response: '7E9056221310007'
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 57
+  response: '7E9056221310039'
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 324
+  response: '7E9056221310144'
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 676
+  response: 7E90562213102A4
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 677
+  response: 7E90562213102A5
+- expected_values:
+    S8_TORQUE_CONVERTER_SLIP_TCM: 679
+  response: 7E90562213102A7

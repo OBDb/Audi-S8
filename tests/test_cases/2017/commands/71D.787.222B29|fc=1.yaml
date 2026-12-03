@@ -1,0 +1,5 @@
+command_id: 71D.787.222B29|fc=1
+test_cases:
+- expected_values:
+    S8_STEER_WHL_ANG: 819
+  response: 78705622B290002

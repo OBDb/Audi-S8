@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211BD
+test_cases:
+- expected_values:
+    S8_EOT_ECM: 52.8
+  response: 7E8056211BD0CBB
+- expected_values:
+    S8_EOT_ECM: 85
+  response: 7E8056211BD0DFD
+- expected_values:
+    S8_EOT_ECM: 87.5
+  response: 7E8056211BD0E16

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221150
+test_cases:
+- expected_values:
+    S8_MISFIRES_C3_ECM: 884
+  response: '7E8056211500374'
+- expected_values:
+    S8_MISFIRES_C3_ECM: 889
+  response: '7E8056211500379'
+- expected_values:
+    S8_MISFIRES_C3_ECM: 899
+  response: '7E8056211500383'
+- expected_values:
+    S8_MISFIRES_C3_ECM: 900
+  response: '7E8056211500384'
+- expected_values:
+    S8_MISFIRES_C3_ECM: 903
+  response: '7E8056211500387'

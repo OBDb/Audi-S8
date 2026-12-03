@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221131
+test_cases:
+- expected_values:
+    S8_PQ35_POST_INJ_3_START: 20
+  response: 7E80562113103E8
+- expected_values:
+    S8_PQ35_POST_INJ_3_START: 35.98
+  response: '7E8056211310707'
+- expected_values:
+    S8_PQ35_POST_INJ_3_START: 41
+  response: '7E8056211310802'
+- expected_values:
+    S8_PQ35_POST_INJ_3_START: 46
+  response: 7E80562113108FC
+- expected_values:
+    S8_PQ35_POST_INJ_3_START: 97.98
+  response: '7E8056211311323'

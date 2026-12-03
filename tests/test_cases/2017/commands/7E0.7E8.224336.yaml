@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.224336
+test_cases:
+- expected_values:
+    S8_HEATER_SUPPORT_PMP_SPEC: 77.41
+  response: 7E8056243361E3D

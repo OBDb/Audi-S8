@@ -1,0 +1,14 @@
+command_id: 7E1.220302
+test_cases:
+- expected_values:
+    S8_DRIVE_TIME: 3043.5
+  response: 7E9056203022F8E
+- expected_values:
+    S8_DRIVE_TIME: 3044.75
+  response: 7E9056203022F93
+- expected_values:
+    S8_DRIVE_TIME: 3045.5
+  response: 7E9056203022F96
+- expected_values:
+    S8_DRIVE_TIME: 3046.25
+  response: 7E9056203022F99

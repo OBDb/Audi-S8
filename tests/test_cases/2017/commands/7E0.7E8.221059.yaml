@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221059
+test_cases:
+- expected_values:
+    S8_ACCEL_PEDAL_TQ_LIM: 20.7
+  response: 7E80562105900CF
+- expected_values:
+    S8_ACCEL_PEDAL_TQ_LIM: 47.2
+  response: 7E80562105901D8

@@ -1,0 +1,20 @@
+command_id: 7E1.7E9.22102B
+test_cases:
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 0
+  response: 7E90462102B00
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 7
+  response: 7E90462102B07
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 13
+  response: 7E90462102B0D
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 30
+  response: 7E90462102B1E
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 34
+  response: 7E90462102B22
+- expected_values:
+    S8_PQ35_CLUTCH_1_T: 39
+  response: 7E90462102B27

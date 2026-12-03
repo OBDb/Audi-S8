@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221156|din=03
+test_cases:
+- expected_values:
+    S8_7E0_1156_RAW: 306
+  response: '7E8056211560132'
+- expected_values:
+    S8_7E0_1156_RAW: 307
+  response: '7E8056211560133'
+- expected_values:
+    S8_7E0_1156_RAW: 309
+  response: '7E8056211560135'
+- expected_values:
+    S8_7E0_1156_RAW: 310
+  response: '7E8056211560136'
+- expected_values:
+    S8_7E0_1156_RAW: 311
+  response: '7E8056211560137'

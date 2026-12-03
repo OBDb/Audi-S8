@@ -1,0 +1,11 @@
+command_id: 7E1.222B1C
+test_cases:
+- expected_values:
+    S8_TIRE_FR_SPD: 0
+  response: 7E905622B1C0000
+- expected_values:
+    S8_TIRE_FR_SPD: 51
+  response: 7E905622B1C01FE
+- expected_values:
+    S8_TIRE_FR_SPD: 115.1
+  response: 7E905622B1C047F

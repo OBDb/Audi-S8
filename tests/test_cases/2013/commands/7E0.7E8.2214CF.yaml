@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2214CF
+test_cases:
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.3524
+  response: 7E8056214CF6519
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.3648
+  response: 7E8056214CF6538
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.3772
+  response: 7E8056214CF6557
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.39
+  response: 7E8056214CF6577
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.4148
+  response: 7E8056214CF65B5
+- expected_values:
+    S8_MAIN_INJ_DUR: 10.44
+  response: 7E8056214CF65F4

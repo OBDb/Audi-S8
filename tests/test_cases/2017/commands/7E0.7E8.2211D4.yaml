@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211D4
+test_cases:
+- expected_values:
+    S8_TURBOCHARGER_INLET_P: 578.4375
+  response: 7E8056211D41CEC
+- expected_values:
+    S8_TURBOCHARGER_INLET_P: 589.6875
+  response: 7E8056211D41D7C

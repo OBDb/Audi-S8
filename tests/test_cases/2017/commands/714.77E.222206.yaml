@@ -1,0 +1,20 @@
+command_id: 714.77E.222206
+test_cases:
+- expected_values:
+    S8_FLI: 13
+  response: 77E046222060D
+- expected_values:
+    S8_FLI: 27
+  response: 77E046222061B
+- expected_values:
+    S8_FLI: 33
+  response: '77E0462220621'
+- expected_values:
+    S8_FLI: 34
+  response: '77E0462220622'
+- expected_values:
+    S8_FLI: 52
+  response: '77E0462220634'
+- expected_values:
+    S8_FLI: 55
+  response: '77E0462220637'

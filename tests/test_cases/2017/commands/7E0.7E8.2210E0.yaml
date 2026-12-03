@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2210E0
+test_cases:
+- expected_values:
+    S8_ODO: 102738
+  response: 7E8076210E000019152
+- expected_values:
+    S8_ODO: 102911
+  response: 7E8076210E0000191FF
+- expected_values:
+    S8_ODO: 102912
+  response: 7E8076210E000019200
+- expected_values:
+    S8_ODO: 112920
+  response: 7E8076210E00001B918

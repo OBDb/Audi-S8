@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22167D|din=03
+test_cases:
+- expected_values:
+    S8_PQ35_POST_INJ_3_QTY_SPEC_7E0_167D: 31.56
+  response: 7E80562167D0C54
+- expected_values:
+    S8_PQ35_POST_INJ_3_QTY_SPEC_7E0_167D: 32.92
+  response: 7E80562167D0CDC
+- expected_values:
+    S8_PQ35_POST_INJ_3_QTY_SPEC_7E0_167D: 33.85
+  response: 7E80562167D0D39

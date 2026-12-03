@@ -1,0 +1,29 @@
+command_id: 746.7B0.222609
+test_cases:
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 32
+  response: 7B0056226090140
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 35
+  response: 7B005622609015E
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 35.5
+  response: 7B0056226090163
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 36.5
+  response: 7B005622609016D
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 38
+  response: 7B005622609017C
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 40
+  response: 7B0056226090190
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 46
+  response: 7B00562260901CC
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 46.5
+  response: 7B00562260901D1
+- expected_values:
+    S8_HVAC_OUTSIDE_T: 51
+  response: 7B00562260901FE

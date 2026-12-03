@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221461
+test_cases:
+- expected_values:
+    S8_DPF_FUEL_CONS_SINCE_2: 79.86
+  response: 7E8076214610F99465C
+- expected_values:
+    S8_DPF_FUEL_CONS_SINCE_2: 86.5
+  response: 7E80762146110E5EA9E

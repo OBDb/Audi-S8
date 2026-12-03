@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    S8_OPEN_CAM_SHFT_ANG: 45.9
+  response: 7E8056210EA01CB
+- expected_values:
+    S8_OPEN_CAM_SHFT_ANG: 69.3
+  response: 7E8056210EA02B5

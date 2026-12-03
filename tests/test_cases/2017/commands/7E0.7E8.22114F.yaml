@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22114F
+test_cases:
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.55
+  response: 7E80562114F0037
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.56
+  response: 7E80562114F0038
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.58
+  response: 7E80562114F003A
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.59
+  response: 7E80562114F003B
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.6
+  response: 7E80562114F003C
+- expected_values:
+    S8_PQ35_SOOT_MASS_CALC_7E0_114F: 0.61
+  response: 7E80562114F003D

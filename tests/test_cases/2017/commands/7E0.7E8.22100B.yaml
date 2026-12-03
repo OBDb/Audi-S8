@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.22100B
+test_cases:
+- expected_values:
+    S8_ENG_RADIATOR_FAN_REQ: 100
+  response: 7E80762100BFFF85EE0

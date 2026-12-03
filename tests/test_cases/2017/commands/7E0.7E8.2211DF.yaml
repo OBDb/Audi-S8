@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DF
+test_cases:
+- expected_values:
+    S8_POWERTRAIN_OVERALL: 9.99
+  response: 7E8056211DF03E7
+- expected_values:
+    S8_POWERTRAIN_OVERALL: 14.89
+  response: 7E8056211DF05D1

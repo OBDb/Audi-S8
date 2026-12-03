@@ -1,0 +1,26 @@
+command_id: 710.77A.222A0C
+test_cases:
+- expected_values:
+    S8_BAT_SOC: 57
+  response: 77A04622A0C39
+- expected_values:
+    S8_BAT_SOC: 61
+  response: 77A04622A0C3D
+- expected_values:
+    S8_BAT_SOC: 63
+  response: 77A04622A0C3F
+- expected_values:
+    S8_BAT_SOC: 77
+  response: 77A04622A0C4D
+- expected_values:
+    S8_BAT_SOC: 82
+  response: 77A04622A0C52
+- expected_values:
+    S8_BAT_SOC: 85
+  response: 77A04622A0C55
+- expected_values:
+    S8_BAT_SOC: 86
+  response: 77A04622A0C56
+- expected_values:
+    S8_BAT_SOC: 87
+  response: 77A04622A0C57

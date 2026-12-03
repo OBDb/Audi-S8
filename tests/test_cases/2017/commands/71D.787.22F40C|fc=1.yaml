@@ -1,0 +1,8 @@
+command_id: 71D.787.22F40C|fc=1
+test_cases:
+- expected_values:
+    S8_RPM_71D: 1322.5
+  response: 7870562F40C14AA
+- expected_values:
+    S8_RPM_71D: 1354
+  response: 7870562F40C1528

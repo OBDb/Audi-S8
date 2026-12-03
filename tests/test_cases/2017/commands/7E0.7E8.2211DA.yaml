@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2211DA
+test_cases:
+- expected_values:
+    S8_INT_MANIFOLD_P: 442.10938
+  response: 7E8056211DA161B
+- expected_values:
+    S8_INT_MANIFOLD_P: 592.03125
+  response: 7E8056211DA1D9A
